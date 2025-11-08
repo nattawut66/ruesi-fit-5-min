@@ -1,0 +1,36 @@
+/* src/components/ProfileMenu.css */
+.profile-menu {
+  position: absolute; /* ทำให้มัน "ลอย" */
+  top: 70px; /* ระยะห่างจากขอบบน (ปรับได้) */
+  right: 2rem; /* ระยะห่างจากขอบขวา */
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 200px;
+  z-index: 100; /* ให้อยู่เหนือทุกสิ่ง */
+  overflow: hidden; /* ทำให้ขอบมนสวยงาม */
+}
+
+.profile-menu ul {
+  list-style: none; /* ลบจุดๆ */
+  margin: 0;
+  padding: 0.5rem 0; /* เว้นระยะบนล่างของเมนู */
+}
+
+.profile-menu li {
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #333;
+}
+
+.profile-menu li:hover {
+  background-color: #f0f4f8; /* สีเทาอ่อนตอนเอาเมาส์ชี้ */
+}
+
+.profile-menu .menu-signout {
+  color: #e53e3e; /* สีแดงสำหรับ Sign out */
+  border-top: 1px solid #eee; /* เส้นกั้น */
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+}

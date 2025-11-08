@@ -1,0 +1,63 @@
+/* src/pages/SignUpPage.css */
+
+.signup-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* ใช้ min-height เผื่อฟอร์มมันยาว */
+  width: 100vw;
+  background-color: #5196a8;
+  padding: 2rem 0; /* เพิ่มช่องว่างบนล่าง */
+}
+
+/* เราใช้ .login-container ซ้ำได้เลย เพราะสไตล์มันเหมือนกัน */
+.signup-container {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  width: 400px; /* ขยายความกว้างนิดนึง */
+  text-align: center;
+}
+
+.signup-container h2 {
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* ใช้ .login-input ซ้ำได้เลย */
+.signup-input {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 15px;
+  background-color: #e9e7ff;
+  font-size: 1rem;
+}
+
+/* เราสามารถใช้ .login-button ซ้ำได้ */
+.signup-button {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 15px;
+  background-color: #f59e0b;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.login-link {
+  margin-top: 1.5rem;
+  color: #555;
+  font-size: 0.9rem;
+}
+.login-link span {
+  color: #007bff;
+  font-weight: bold;
+  cursor: pointer;
+}

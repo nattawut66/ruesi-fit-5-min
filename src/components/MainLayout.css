@@ -1,0 +1,43 @@
+/* src/components/MainLayout.css */
+
+/* --- 1. แถบบาร์ด้านบน (เหมือนเดิม) --- */
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #56a1b4;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header-logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;         /* 1. สั่งให้ "จัดแถว" */
+  align-items: center; /* 2. สั่งให้ "อยู่กลาง" (แนวตั้ง) */
+  gap: 0.75rem;          /* 3. สั่งให้ "เว้นระยะ" ระหว่างโลโก้กับข้อความ */
+}
+
+.profile-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  cursor: pointer;
+  position: relative; /* เพิ่ม position เพื่อให้เมนูอ้างอิงได้ */
+}
+
+/* --- 2. ส่วนเนื้อหาหลัก (ปรับปรุงใหม่) --- */
+/* นี่คือ "พื้นที่" ที่จะใช้ฉายหน้าต่างๆ */
+.layout-content-area {
+  padding: 2rem;
+  background-color: #5196a8;
+  min-height: calc(100vh - 81px);
+
+  /* --- เพิ่ม 3 บรรทัดนี้ครับ! --- */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

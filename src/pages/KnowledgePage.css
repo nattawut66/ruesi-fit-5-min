@@ -1,0 +1,48 @@
+/* src/pages/KnowledgePage.css */
+
+/* เราจะใช้ .content-card เป็น "การ์ด" หลัก
+   (เราสามารถนำสไตล์นี้ไปใช้ซ้ำในหน้า About Us ได้ด้วย) 
+*/
+.content-card {
+  padding: 2rem 3rem; /* เว้นระยะข้างในเยอะหน่อย */
+  max-width: 900px; /* ความกว้างสูงสุด */
+  margin: 0 auto; /* จัดให้อยู่กลางแนวนอน */
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.content-card h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #eee; /* เส้นคั่นบางๆ */
+  padding-bottom: 1rem;
+}
+
+.content-card p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.7; /* ทำให้อ่านง่ายขึ้น */
+  margin-bottom: 1.5rem;
+}
+
+.content-card h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #444;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* เผื่อคุณอยากใส่รูปท่าประกอบ */
+.knowledge-image {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  margin: 1rem 0;
+  display: block; /* ทำให้จัดกลาง (คู่กับ margin: auto) */
+  margin-left: auto;
+  margin-right: auto;
+}

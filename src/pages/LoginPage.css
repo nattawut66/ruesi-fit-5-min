@@ -1,0 +1,65 @@
+/* นี่คือไฟล์ CSS เราจะเขียน "ภาษา" ที่ใช้อธิบายความสวยงามกัน */
+
+/* .login-page คือกล่องหลักที่คลุมทั้งหน้า */
+.login-page {
+  display: flex; /* จัดของให้อยู่ตรงกลาง */
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* ให้เต็มความสูงจอ */
+  width: 100vw;
+  background-color: #5196a8; /* สีพื้นหลังเทาอ่อนๆ */
+}
+
+/* .login-container คือกล่องสีขาวขอบมน */
+.login-container {
+  background-color: white;
+  padding: 2rem; /* ดันขอบข้างใน */
+  border-radius: 20px; /* ทำให้ขอบมน */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* เพิ่มเงาจางๆ */
+  width: 350px; /* กำหนดความกว้าง */
+  text-align: center; /* จัดทุกอย่างให้อยู่กลางกล่อง */
+}
+
+/* .login-logo คือรูปโลโก้ */
+.login-logo {
+  width: 150px; /* ปรับขนาดโลโก้ */
+  height: 150px;
+  margin-bottom: 1.5rem; /* เว้นระยะห่างจากข้างล่าง */
+}
+
+/* .login-input คือกล่องพิมพ์สีม่วง */
+.login-input {
+  width: 100%; /* กว้างเต็มกล่อง */
+  padding: 1rem; /* ขยายข้างในให้พิมพ์ง่าย */
+  margin-bottom: 1rem; /* เว้นระยะห่าง */
+  border: none; /* เอาขอบสีดำทิ้งไป */
+  border-radius: 15px; /* ทำให้ขอบมน */
+  background-color: #e9e7ff; /* สีม่วงอ่อนตามแบบ [cite: 1, 2] */
+  font-size: 1rem; /* ขนาดตัวอักษร */
+}
+
+/* .login-button คือปุ่มสีส้ม */
+.login-button {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 15px;
+  background-color: #f59e0b; /* สีส้มตามแบบ  */
+  color: white; /* ตัวอักษรสีขาว */
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer; /* ทำให้เมาส์เป็นรูปมือ */
+  margin-top: 1rem; /* เว้นระยะจากข้างบน */
+}
+
+/* .signup-link คือลิงก์ไปหน้า Sign Up */
+.signup-link {
+  margin-top: 1.5rem; /* เว้นระยะ */
+  color: #555; /* สีเทาเข้ม */
+  font-size: 0.9rem;
+}
+.signup-link span { /* เฉพาะคำว่า Sign Up */
+  color: #007bff; /* เป็นสีน้ำเงิน */
+  font-weight: bold;
+  cursor: pointer;
+}

@@ -1,0 +1,49 @@
+/* src/pages/AboutPage.css */
+.about-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f0f4f8;
+}
+.about-content {
+  padding: 3rem;
+  max-width: 900px;
+  margin: 2rem auto;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: center; /* จัดกลาง */
+}
+.about-content img {
+  width: 150px; /* ตราสัญลักษณ์ (ดึงจากไดรฟ์) */
+  margin-bottom: 1.5rem;
+}
+.about-content h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+.about-content p {
+  font-size: 1.1rem;
+  color: #000000;
+  margin-bottom: 2rem;
+  line-height: 2;
+}
+.google-form-embed {
+  width: 100%;
+  height: 600px;
+  border: none;
+  border-radius: 10px;
+}
+
+/* src/pages/AboutPage.css */
+
+/* ... (โค้ดเก่าทั้งหมด) ... */
+
+/* --- เพิ่มโค้ดนี้ที่ล่างสุด --- */
+/* สั่งงาน "ป้ายชื่อ" ที่เราเพิ่งติดไป */
+.form-title {
+  font-size: 20 px;  /* <-- 🎨 ปรับขนาดตัวอักษรได้ที่นี่ */
+
+  /* (มันจะยังใช้ 'margin-bottom' จาก h2 ตัวเดิม 
+     แต่ถ้าอยากแก้ ก็แก้ตรงนี้ได้เลย) 
+  */
+}

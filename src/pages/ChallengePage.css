@@ -1,0 +1,54 @@
+/* src/pages/ChallengePage.css (เวอร์ชัน "Reset") */
+
+.challenge-page-container {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 2rem;
+  justify-content: center;
+}
+
+/* --- 1. ฝั่งซ้าย (วิดีโอตัวอย่าง) --- */
+.preview-wrapper {
+  flex: 1; 
+  min-width: 400px;
+  max-width: 640px;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.preview-wrapper h2 { margin-bottom: 1rem; }
+.preview-wrapper p { margin-bottom: 1rem; }
+.preview-video {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+/* --- 2. ฝั่งขวา (กล้องผู้ใช้) --- */
+.camera-wrapper {
+  flex: 1;
+  min-width: 400px;
+  max-width: 640px;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+}
+
+.camera-feed {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background-color: #222; /* สีพื้นหลังดำๆ ตอนโหลด */
+  transform: scaleX(-1); /* "กระจกเงา" */
+}
+
+.camera-wrapper .loading-text {
+  font-size: 1.2rem;
+  color: #777;
+}

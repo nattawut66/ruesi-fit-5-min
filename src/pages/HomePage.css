@@ -1,0 +1,70 @@
+/* src/pages/HomePage.css */
+
+.home-page {
+  width: 200%;
+  min-height: 200vh;
+  background-color: #ffffff; /* สีพื้นหลังเทาอ่อน */
+}
+
+/* --- 1. แถบบาร์ด้านบน --- */
+
+
+/* --- 3. กล่องแสดงคะแนน --- */
+.score-display {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem; /* เว้นช่องว่างระหว่างรูปกับข้อความ */
+  margin-bottom: 2.5rem;
+}
+
+.rank-symbol {
+  width: 200px;
+  height: 200px;
+  /* (เดี๋ยวเราจะใส่รูปสัญลักษณ์ Rank ตรงนี้) */
+}
+
+.score-text h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+}
+.score-text p {
+  font-size: 1.2rem;
+  color: #555;
+  /* (เราจะใส่ชื่อ Username ตรงนี้) */
+}
+
+/* --- 4. ปุ่มเมนู --- */
+.menu-buttons {
+  display: flex;
+  gap: 5rem; /* เว้นระยะห่างระหว่างปุ่ม */
+}
+
+.menu-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 180px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-decoration: none; /* เอาขีดเส้นใต้ลิงก์ออก */
+  color: #333;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-button:hover {
+  transform: translateY(-5px); /* ทำให้ปุ่ม "ลอย" ขึ้น */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.menu-button img {
+  width: 120px; /* ขนาดไอคอนในปุ่ม */
+  height: 120px;
+  margin-bottom: 0.5rem;
+}
